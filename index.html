@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>weather-app</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <h1>Weather-App🌦️</h1>
+
+  <div class="clockDate">
+    <canvas id="analogClock" width="150" height="150"></canvas>
+    <p id="dateHighlight"></p>
+  </div>
+  
+  <div class="searchBox">
+    <input type="text" id="cityInput" placeholder="Enter city name">
+    <div id="suggestions"></div>
+    <button id="searchBtn">Search</button>
+    <button id="geoBtn">📍 My Location</button>
+  </div>
+
+  <div class="weatherCard hidden">
+    <h2 id="cityName"></h2>
+    <img id="weatherIcon" src="" alt="Weather Icon">
+    <h3 id="temperature"></h3>
+    <p id="description"></p>
+    <p>💧 Humidity: <span id="humidity"></span>%</p>
+    <p>💨 Wind: <span id="wind"></span> km/h <span id="windCompass" class="windCompass">🧭</span></p>
+  </div>
+
+  <div class="forecastCardContainer hidden" id="forecastContainer">
+    <!-- 5-day forecast cards injected here -->
+  </div>
+
+  <div class="footer">
+    <p>Created by Iyyappan 😎</p>
+  </div>
+</div>
+
+<div id="backgroundEffects"></div>
+<script src="script.js"></script>
+</body>
+</html>
